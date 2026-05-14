@@ -1,0 +1,10 @@
+[terminal]
+vt = 1
+
+[initial_session]
+command = "/home/theoldnation/.config/mango/steam-mode.sh"
+user = "theoldnation"
+
+[default_session]
+command = "/home/theoldnation/.config/mango/steam-mode.sh"
+user = "theoldnation"
