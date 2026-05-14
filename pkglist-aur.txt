@@ -1,0 +1,8 @@
+brave-origin-beta-bin
+dmemcg-booster
+gamescope-session-steam-git
+mangowm-git
+topgrade-bin
+vesktop
+yay-bin
+yay-bin-debug

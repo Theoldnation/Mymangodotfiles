@@ -1,0 +1,26 @@
+# ~/.config/topgrade.toml
+# Complete Topgrade Configuration
+
+[misc]
+# Cache sudo credentials at the start so the script doesn't stall waiting for a password
+pre_sudo = true
+
+# Disable specific Topgrade steps (Firmware updates are disabled here)
+disable = ["firmware", "clam_av_db"]
+
+[pre_commands]
+# Triggers a Timeshift snapshot right before Topgrade starts updating packages
+"Timeshift Snapshot" = "sudo timeshift --create --comments 'Pre-Topgrade Snapshot' --tags O"
+# Scans the AUR build cache using the fast daemonized ClamAV scanner
+"AUR Cache Scan" = "clamdscan --multiscan --fdpass ~/.cache/yay/"
+
+
+[commands]
+# Pulls, SCANS, builds, and installs DMS while skipping the systemd service target
+"Upgrade DankMaterialShell" = "cd /home/theoldnation/dms/ && git pull && clamdscan --multiscan --fdpass . && make clean build && sudo make install-bin install-shell install-completions install-icon install-desktop"
+
+
+[linux]
+# Arch Linux specific options
+arch_package_manager = "yay"
+yay_arguments = "--devel"

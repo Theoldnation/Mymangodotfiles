@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <icon>io.github.peazip.PeaZip</icon>
+    <name>Extract Here (PeaZip)</name>
+    <submenu></submenu>
+    <unique-id>peazip-extract-here</unique-id>
+    <command>flatpak run io.github.peazip.PeaZip -ext2here %F</command>
+    <description>Extracts the archive in the current directory</description>
+    <patterns>*.zip;*.rar;*.7z;*.tar;*.gz;*.bz2;*.xz;*.tar.gz;*.zst</patterns>
+    <other-files/>
+  </action>
+
+  <action>
+    <icon>io.github.peazip.PeaZip</icon>
+    <name>Extract to Folder (PeaZip)</name>
+    <submenu></submenu>
+    <unique-id>peazip-extract-folder</unique-id>
+    <command>flatpak run io.github.peazip.PeaZip -ext2folder %F</command>
+    <description>Extracts into a new folder named after the archive</description>
+    <patterns>*.zip;*.rar;*.7z;*.tar;*.gz;*.bz2;*.xz;*.tar.gz;*.zst</patterns>
+    <other-files/>
+  </action>
+
+  <action>
+    <icon>io.github.peazip.PeaZip</icon>
+    <name>Add to Archive (PeaZip)</name>
+    <submenu></submenu>
+    <unique-id>peazip-add-archive</unique-id>
+    <command>flatpak run io.github.peazip.PeaZip -add2archive %F</command>
+    <description>Create a new archive from selected files</description>
+    <patterns>*</patterns>
+    <directories/>
+    <other-files/>
+  </action>
+
+<action>
+    <icon>security-high</icon>
+    <name>Scan with ClamAV (Multi-thread)</name>
+    <submenu></submenu>
+    <unique-id>clamdscan-multithread</unique-id>
+    <command>kitty --hold sh -c "echo 'Starting Multi-threaded Scan...'; clamdscan --multiscan --fdpass %F"</command>
+    <description>Scan files for viruses using multiple threads</description>
+    <patterns>*</patterns>
+    <directories/>
+    <audio-files/>
+    <image-files/>
+    <other-files/>
+    <text-files/>
+    <video-files/>
+  </action>>
+</action>
+

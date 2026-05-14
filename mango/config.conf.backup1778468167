@@ -1,0 +1,13 @@
+env=QT_QPA_PLATFORM,wayland
+env=ELECTRON_OZONE_PLATFORM_HINT,auto
+env=QT_QPA_PLATFORMTHEME,gtk3
+exec-once=dms run
+exec=~/.local/bin/mangowm-watchtower.sh &
+exec-once=/usr/lib/mate-polkit/polkit-mate-authentication-agent-1 &
+exec-once=wl-paste --type text --watch cliphist store
+source=~/.config/mango/keybinds.conf
+source=~/.config/mango/appereance.conf
+source=~/.config/mango/windowrules.conf
+source=~/.config/mango/functionality.conf
+
+source=./dms/cursor.conf

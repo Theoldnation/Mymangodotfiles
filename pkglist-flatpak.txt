@@ -1,0 +1,10 @@
+com.github.tchx84.Flatseal
+com.moonlight_stream.Moonlight
+com.rtosta.zapzap
+com.vysp3r.ProtonPlus
+dev.lizardbyte.app.Sunshine
+io.github.peazip.PeaZip
+it.mijorus.gearlever
+net.retrodeck.retrodeck
+org.DolphinEmu.dolphin-emu
+rocks.shy.VacuumTube
